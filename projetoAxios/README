@@ -1,0 +1,4 @@
+DENTRO DO BACKEND:
+npm init -y
+npm install express cors
+
